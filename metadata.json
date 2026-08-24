@@ -1,0 +1,7 @@
+{
+  "name": "Alarm",
+  "description": "Aplikasi alarm modern dan minimalis dengan pengingat suara, kalkulasi waktu tepat, notifikasi, dan pengelolaan jadwal harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
